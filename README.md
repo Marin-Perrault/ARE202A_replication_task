@@ -15,12 +15,13 @@ This repository reproduces the main coefficients in Table 2, Panel A (ERCOT), co
 .
 ├── README.md             # Replication instructions
 ├── report.pdf            # Replication report
-├── run.R                 # Estimate the five OLS specifications
-├── export_latex.R        # Export the regression table to LaTeX
-├── extract.py            # Optional data extraction script
+├── code/
+│   ├── run.R             # Estimate the five OLS specifications
+│   ├── export_latex.R    # Export the regression table to LaTeX
+│   └── extract.py        # Optional data extraction script
 ├── data/
 │   └── ercot.csv         # Analysis dataset
-└── results/              # Generated outputs
+└── results/              # Generated output tables
     ├── table2.csv
     └── table2.tex
 ```
