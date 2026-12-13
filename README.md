@@ -47,7 +47,7 @@ python extract.py /path/to/ERCOT_Final.dta
 ## Reproduction instructions
 
 1. Download or clone this repository and extract it if downloaded as a ZIP file.
-2. Open R or RStudio and set the working directory to the repository root (the folder containing `run.R`).
+2. Open R or RStudio and set the working directory to the repository root (the folder containing `README.md`).
 3. Run:
 
 ```r
