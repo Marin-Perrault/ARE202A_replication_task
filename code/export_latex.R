@@ -1,4 +1,4 @@
-# Run from the repository root, after run.R. No extra R packages required.
+# Run in run.R. No extra R packages required.
 r <- read.csv('results/table2.csv')
 stopifnot(all(1:5 %in% r$column))
 row <- function(label, values) paste0(paste(c(label, values), collapse=' & '), ' \\\\')
