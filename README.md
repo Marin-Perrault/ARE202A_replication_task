@@ -49,14 +49,12 @@ python extract.py /path/to/ERCOT_Final.dta
 
 ```r
 source("run.R")
-source("export_latex.R")
 ```
 
 Alternatively, from a terminal opened in the repository root:
 
 ```bash
 Rscript run.R
-Rscript export_latex.R
 ```
 
 No additional data downloads or Stata installation are required.
