@@ -1,0 +1,35 @@
+\begin{table}[htbp]
+\centering
+\caption{Replication of Table 2, Panel A: ERCOT}
+\label{tab:replication}
+\small
+\begin{tabular}{lccccc}
+\toprule
+ & Total damage & Total damage & Total damage & Total damage & Total damage \\
+ & (1) & (2) & (3) & (4) & (5) \\
+\midrule
+\multicolumn{6}{l}{\textit{Panel A. ERCOT}} \\
+Wind & -51.65 & -50.30 & -52.77 & -51.84 & -52.35 \\
+ & (3.314) & (1.647) & (1.905) & (1.823) & (1.887) \\
+\addlinespace
+Wind $\times$ Congested & 8.83 & 12.10 & 11.63 & 9.79 & 12.36 \\
+ & (2.968) & (2.117) & (1.980) & (1.795) & (2.263) \\
+\addlinespace
+Congested & 4,220 & -62,095 & -58,751 & -50,393 & 315,156 \\
+ & (15,731) & (9,603) & (9,228) & (8,500) & (394,782) \\
+\addlinespace
+\midrule
+Additional controls & N & N & Y & Y & Y \\
+Zonal load & N & N & N & Y & Y \\
+Fully interacted & N & N & N & N & Y \\
+IV & N & N & N & N & N \\
+\midrule
+Observations & 43,824 & 43,824 & 43,824 & 43,824 & 43,824 \\
+$R^2$ & 0.817 & 0.912 & 0.914 & 0.916 & 0.919 \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\begin{minipage}{0.95\linewidth}\footnotesize
+\textit{Notes:} Dependent variable: total hourly environmental damages. Standard errors clustered by month-year in parentheses. All models include temporal fixed effects. Column (5) interacts controls and fixed effects with congestion.
+\end{minipage}
+\end{table}
