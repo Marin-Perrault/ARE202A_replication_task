@@ -51,13 +51,13 @@ python extract.py /path/to/ERCOT_Final.dta
 3. Run:
 
 ```r
-source("run.R")
+source("code/run.R")
 ```
 
 Alternatively, from a terminal opened in the repository root:
 
 ```bash
-Rscript run.R
+Rscript code/run.R
 ```
 
 No additional data downloads or Stata installation are required.
