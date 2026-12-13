@@ -12,7 +12,6 @@ This repository reproduces the main coefficients in Table 2, Panel A (ERCOT), co
 
 ```text
 .
-.
 ├── README.md             # Replication instructions
 ├── report.pdf            # Replication report
 ├── code/
@@ -30,12 +29,20 @@ This repository reproduces the main coefficients in Table 2, Panel A (ERCOT), co
 
 The data come from the authors' original [replication package](https://www.openicpsr.org/openicpsr/project/119513/version/V1/view), specifically `ERCOT_Final.dta`. The included CSV retains all 43,824 hourly observations and the 17 variables required for the five specifications. No observations are intentionally excluded and no additional sample restrictions are imposed.
 
-The extraction procedure is documented in `extract.py`. This replication starts from the authors' final analysis dataset rather than reconstructing it from raw sources. The original Stata file and replication package are not required to run the main analysis.
+### Data source and license
 
-For provenance only, the CSV can be regenerated from the original Stata file using Python with pandas installed:
+Fell, Harrison, Daniel Kaffine, and Kevin Novan (2021). *Data and Code for: Emissions, Transmission, and the Environmental Value of Renewable Energy*. American Economic Association, distributed by ICPSR. https://doi.org/10.3886/E119513V1.
+
+The original replication package is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). The original ERCOT dataset was reduced to the variables required for this replication and converted from Stata format to CSV. The resulting dataset, `data/ercot.csv`, is redistributed under the same license.
+
+### Data extraction
+
+The extraction procedure is documented in `code/extract.py`. This replication starts from the authors' final analysis dataset rather than reconstructing it from raw sources. The original Stata file and replication package are not required to run the main analysis.
+
+For provenance only, the CSV can be regenerated from the original Stata file using Python with pandas installed. From the repository root, run:
 
 ```bash
-python extract.py /path/to/ERCOT_Final.dta
+python code/extract.py /path/to/ERCOT_Final.dta
 ```
 
 ## Software requirements
